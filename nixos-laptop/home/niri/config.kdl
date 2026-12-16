@@ -647,6 +647,8 @@ binds {
     Mod+Alt+Shift+D hotkey-overlay-title="OCR from screenshot (German)" { spawn "ocr" "deu"; }
     Mod+Alt+Shift+L hotkey-overlay-title="OCR from screenshot (Latin)" { spawn "ocr" "lat"; }
     Mod+Alt+Shift+G hotkey-overlay-title="OCR from screenshot (Ancient Greek)" { spawn "ocr" "grc"; }
+    Mod+Alt+Shift+J hotkey-overlay-title="OCR from screenshot (Japanese)" { spawn "ocr" "jpn"; }
+    Mod+Alt+Shift+K hotkey-overlay-title="OCR from screenshot (Korean)" { spawn "ocr" "kor"; }
 }
 
 cursor {
