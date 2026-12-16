@@ -89,6 +89,7 @@
     # networking
     geteduroam
     geteduroam-cli
+    nordvpn
 
     # misc
     translate-shell # translator
