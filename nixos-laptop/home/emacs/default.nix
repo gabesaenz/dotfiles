@@ -36,7 +36,6 @@
     go-grip
     # org
     wl-clipboard
-    gnome-screenshot
     graphviz
     # nov.el
     unzip
