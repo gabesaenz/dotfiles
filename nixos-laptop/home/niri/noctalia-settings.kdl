@@ -76,6 +76,9 @@ binds {
     // Web Browser
     Mod+B hotkey-overlay-title="Launch Firefox" { spawn "firefox"; }
 
+    // Spaced Repitition System
+    Mod+A hotkey-overlay-title="Launch Anki" { spawn "anki"; }
+
     // Pomodoro Timer
     // start the timer and display a notification that the timer has started
     Mod+T hotkey-overlay-title="Start Pomodoro Timer" { spawn-sh "tomat start && noctalia msg notification-show \"Pomodoro Timer\" \"🍅 Starting Pomodoro Timer\""; }
