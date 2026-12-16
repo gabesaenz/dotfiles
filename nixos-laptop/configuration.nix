@@ -133,6 +133,9 @@
   #     ];
   # };
 
+  # NordVPN
+  services.nordvpn.enable = true;
+
   # Set your time zone.
   time.timeZone = "Europe/Berlin";
 
@@ -239,6 +242,7 @@
       "Standard ab 2024" # eduroam requirement
       "netdev" # eduroam requirement
       "input" # Plover stenography requirement
+      "nordvpn" # NordVPN requirement
     ];
     packages = with pkgs; [
       #  thunderbird
