@@ -119,6 +119,8 @@
     nerd-fonts.noto
     nerd-fonts.victor-mono
     nerd-fonts.symbols-only
+    # CJK Radicals
+    source-han-sans
     # Greek
     gentium # gentium plus for greek
     gentium-plus
@@ -309,6 +311,7 @@
         "Noto Sans"
         "NotoSans Nerd Font"
         "Symbols Nerd Font"
+        "Source Han Sans"
       ];
       monospace = [
         "VictorMono Nerd Font"
